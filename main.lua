@@ -1,1 +1,984 @@
-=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
+require "import"
+import "android.widget.*"
+import "android.view.*"
+import "android.app.*"
+import "android.content.*"
+import "android.media.MediaPlayer"
+import "android.os.*"
+import "java.lang.Runnable"
+import "java.lang.Thread"
+import "java.lang.System"
+import "android.net.Uri"
+import "java.io.File"
+import "java.util.Calendar"
+import "com.androlua.Http"
+import "com.androlua.LuaDialog"
+import "android.speech.tts.TextToSpeech"
+import "java.util.Locale"
+import "android.media.ToneGenerator"
+import "android.media.AudioManager"
+import "android.os.Vibrator"
+import "android.os.Build"
+import "android.os.VibrationEffect"
+
+-- ========= VERSION & REMOTE CONFIG =========
+local CURRENT_VERSION = "1.2"
+local VERSION_URL = "https://raw.githubusercontent.com/blindpowerhub-hash/Battery-speak-assistant/main/virgin.txt"
+local UPDATE_CODE_URL = "https://raw.githubusercontent.com/blindpowerhub-hash/Battery-speak-assistant/main/main.lua"
+local NOTES_URL = "https://raw.githubusercontent.com/blindpowerhub-hash/Battery-speak-assistant/main/note.txt"
+local ENCRYPT_HEADER = "BTPENC1:"
+local DECRYPT_KEY = "" -- Set your key if uploading encrypted payloads
+
+local PLUGIN_PATH = (function()
+  local ok, info = pcall(function() return debug.getinfo(1, "S") end)
+  if ok and info and info.source then
+    local p = info.source:match("^@?(.*)$")
+    if p and p ~= "" then return p end
+  end
+  return "/storage/emulated/0/解说/Plugins/Battery speak assistant/main.lua"
+end)()
+
+local updateInProgress = false
+local remoteNotesCache = "Loading notes..."
+
+local ctxRoot = service or activity
+
+-- ========= PREFS =========
+local prefs = ctxRoot.getSharedPreferences("BatterySpeak", 0)
+local editor = prefs.edit()
+local autoUpdatePrefs = ctxRoot.getSharedPreferences("AutoUpdatePrefs", Context.MODE_PRIVATE)
+
+local function trim(s)
+  if s == nil then return "" end
+  return tostring(s):gsub("^%s*(.-)%s*$", "%1")
+end
+
+local function normalizeVersionString(v)
+  v = trim(v):gsub("^v", ""):gsub("^V", "")
+  return v
+end
+
+local function parseVersionTuple(v)
+  v = normalizeVersionString(v)
+  local major, minor, patch = v:match("^(%d+)%.?(%d*)%.?(%d*)$")
+  if not major then return nil end
+  return {
+    tonumber(major) or 0,
+    tonumber(minor) or 0,
+    tonumber(patch) or 0
+  }
+end
+
+local function isNewerVersion(remoteVer, localVer)
+  local r = parseVersionTuple(remoteVer)
+  local l = parseVersionTuple(localVer)
+  if r and l then
+    for i = 1, 3 do
+      if r[i] > l[i] then return true end
+      if r[i] < l[i] then return false end
+    end
+    return false
+  end
+  local rn = normalizeVersionString(remoteVer)
+  local ln = normalizeVersionString(localVer)
+  return rn ~= "" and rn ~= ln
+end
+
+local function getSpeakEnabled()
+  return prefs.getBoolean("speakEnabled", false)
+end
+
+local function setSpeakEnabled(v)
+  editor.putBoolean("speakEnabled", v)
+  editor.apply()
+end
+
+local function getBgEnabled()
+  return prefs.getBoolean("bgEnabled", true)
+end
+
+local function setBgEnabled(v)
+  editor.putBoolean("bgEnabled", v)
+  editor.apply()
+end
+
+local function getNightModeEnabled()
+  return prefs.getBoolean("nightModeEnabled", false)
+end
+
+local function setNightModeEnabled(v)
+  editor.putBoolean("nightModeEnabled", v)
+  editor.apply()
+end
+
+local function getRepeat()
+  local r = prefs.getInt("repeat", 1)
+  if r < 1 or r > 5 then return 1 end
+  return r
+end
+
+local function setRepeat(v)
+  editor.putInt("repeat", v)
+  editor.apply()
+end
+
+-- "audio" = Assistant Voice (12 MP3 files), "tts" = Device TTS
+local function getVoiceMode()
+  return prefs.getString("voiceMode", "audio")
+end
+
+local function setVoiceMode(mode)
+  editor.putString("voiceMode", mode)
+  editor.apply()
+end
+
+-- ========= AUDIO (CLEAN 12-FILE OFFLINE MAPPING) =========
+local folder = "/storage/emulated/0/解说/Plugins/Battery speak assistant/Batteryspeakassistant/"
+
+local audio = {
+  sample = folder .. "sample_081645067.mp3",
+  connected = folder .. "charger-connected-2_081833220.mp3",
+  disconnected = folder .. "charger-disconnected-2_081932304.mp3",
+  [10] = folder .. "battery-en-10_005437472.mp3",
+  [20] = folder .. "battery-en-20_005607327.mp3",
+  [30] = folder .. "battery-en-30_010019154.mp3",
+  [40] = folder .. "battery-en-40_010159530.mp3",
+  [50] = folder .. "battery-en-50_010256445.mp3",
+  [60] = folder .. "battery-en-60_010354447.mp3",
+  [70] = folder .. "battery-en-70_080809587.mp3",
+  [90] = folder .. "battery-en-90_081106004.mp3",
+  [100] = folder .. "battery-en-100_081212915.mp3"
+}
+
+local player = MediaPlayer()
+local playToken = 0
+local ttsEngine = nil
+local ttsReady = false
+
+local function initTts()
+  if ttsEngine then return end
+  pcall(function()
+    ttsEngine = TextToSpeech(ctxRoot, luajava.createProxy("android.speech.tts.TextToSpeech$OnInitListener", {
+      onInit = function(status)
+        if status == TextToSpeech.SUCCESS then
+          pcall(function()
+            ttsEngine.setLanguage(Locale.getDefault())
+          end)
+          ttsReady = true
+        end
+      end
+    }))
+  end)
+end
+
+local function speakWithTts(text, repeatCount)
+  initTts()
+  if not ttsEngine or not ttsReady then return false end
+  local ok = pcall(function()
+    for i = 1, repeatCount do
+      local mode = (i == 1) and TextToSpeech.QUEUE_FLUSH or TextToSpeech.QUEUE_ADD
+      ttsEngine.speak(tostring(text), mode, nil, "btp_tts_" .. tostring(i))
+    end
+  end)
+  return ok
+end
+
+local function openDeviceTtsSettings()
+  pcall(function()
+    local intent = Intent("com.android.settings.TTS_SETTINGS")
+    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    ctxRoot.startActivity(intent)
+  end)
+end
+
+local function fileExists(path)
+  if not path then return false end
+  local ok, exists = pcall(function()
+    return File(path).exists()
+  end)
+  return ok and exists
+end
+
+local function countMissingAudios()
+  local missing = 0
+  for _, path in pairs(audio) do
+    if not fileExists(path) then
+      missing = missing + 1
+    end
+  end
+  return missing
+end
+
+function playAudio(path, repeatCount, forcePlay, ttsFallbackText)
+  if not forcePlay and not getSpeakEnabled() then return end
+
+  repeatCount = repeatCount or getRepeat()
+  if repeatCount < 1 then repeatCount = 1 end
+
+  if getVoiceMode() == "tts" and ttsFallbackText then
+    if speakWithTts(ttsFallbackText, repeatCount) then
+      return
+    end
+  end
+
+  if not fileExists(path) then return end
+
+  playToken = playToken + 1
+  local currentToken = playToken
+
+  pcall(function()
+    local count = 0
+
+    local function playOnce()
+      if currentToken ~= playToken then return end
+      if count >= repeatCount then return end
+      count = count + 1
+
+      player.stop()
+      player.reset()
+      player.setDataSource(path)
+      player.setOnPreparedListener{
+        onPrepared = function(mp)
+          if currentToken ~= playToken then return end
+          mp.start()
+        end
+      }
+      player.setOnCompletionListener{
+        onCompletion = function()
+          if currentToken ~= playToken then return end
+          playOnce()
+        end
+      }
+      player.prepareAsync()
+    end
+
+    playOnce()
+  end)
+end
+
+-- ========= BATTERY & NIGHT MODE =========
+local lastCharging = nil
+local lastPowerEventTime = 0
+local POWER_DEBOUNCE_MS = 1200
+local lastAnnouncedCharging = -1
+local lastAnnouncedDischarging = -1
+local currentLevel = 0
+local currentCharging = false
+
+local function isNightQuietTime()
+  if not getNightModeEnabled() then return false end
+  local cal = Calendar.getInstance()
+  local hour = cal.get(Calendar.HOUR_OF_DAY)
+  return (hour >= 22) or (hour < 6)
+end
+
+local function parseBatteryIntent(intent)
+  if not intent then
+    return currentLevel, currentCharging
+  end
+  local level = intent.getIntExtra("level", currentLevel)
+  local scale = intent.getIntExtra("scale", 100)
+  if scale and scale > 0 and scale ~= 100 then
+    level = math.floor((level * 100) / scale)
+  end
+  local status = intent.getIntExtra("status", -1)
+  local plugged = intent.getIntExtra("plugged", 0)
+  local isCharging = (status == BatteryManager.BATTERY_STATUS_CHARGING)
+    or (status == BatteryManager.BATTERY_STATUS_FULL)
+    or (plugged > 0)
+  return level, isCharging
+end
+
+local function triggerPowerSound(nowCharging)
+  if not getSpeakEnabled() then
+    lastCharging = nowCharging
+    return
+  end
+
+  local now = SystemClock.elapsedRealtime()
+  if (now - lastPowerEventTime) < POWER_DEBOUNCE_MS then
+    return
+  end
+
+  if lastCharging == nil then
+    lastCharging = nowCharging
+    return
+  end
+
+  if nowCharging ~= lastCharging then
+    lastCharging = nowCharging
+    lastPowerEventTime = now
+    if nowCharging then
+      playAudio(audio.connected, 1, false, "Charger connected")
+    else
+      playAudio(audio.disconnected, 1, false, "Charger disconnected")
+    end
+  end
+end
+
+local function processBatteryState(level, isCharging, fromPowerAction)
+  currentLevel = level
+  currentCharging = isCharging
+
+  if fromPowerAction ~= nil then
+    triggerPowerSound(fromPowerAction)
+  else
+    triggerPowerSound(isCharging)
+  end
+
+  if not getSpeakEnabled() then return end
+
+  if isNightQuietTime() then
+    if level == 10 and lastAnnouncedDischarging ~= 10 then
+      lastAnnouncedDischarging = 10
+      playAudio(audio[10], getRepeat(), false, "Battery 10 percent")
+    end
+    return
+  end
+
+  if audio[level] then
+    if isCharging then
+      if level ~= lastAnnouncedCharging then
+        lastAnnouncedCharging = level
+        lastAnnouncedDischarging = -1
+        playAudio(audio[level], getRepeat(), false, "Battery " .. level .. " percent")
+      end
+    else
+      if level ~= lastAnnouncedDischarging then
+        lastAnnouncedDischarging = level
+        lastAnnouncedCharging = -1
+        playAudio(audio[level], getRepeat(), false, "Battery " .. level .. " percent")
+      end
+    end
+  end
+end
+
+-- ========= INSTANT BROADCAST RECEIVER (NO POLLING DELAY) =========
+local batteryReceiver = nil
+local receiverRegistered = false
+
+local function registerBatteryReceivers()
+  if receiverRegistered then return end
+  pcall(function()
+    batteryReceiver = luajava.createProxy("android.content.BroadcastReceiver", {
+      onReceive = function(ctx, intent)
+        if not intent then return end
+        local action = intent.getAction()
+        if action == Intent.ACTION_POWER_CONNECTED then
+          local sticky = ctxRoot.registerReceiver(nil, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+          local lvl, _ = parseBatteryIntent(sticky)
+          processBatteryState(lvl, true, true)
+        elseif action == Intent.ACTION_POWER_DISCONNECTED then
+          local sticky = ctxRoot.registerReceiver(nil, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+          local lvl, _ = parseBatteryIntent(sticky)
+          processBatteryState(lvl, false, false)
+        elseif action == Intent.ACTION_BATTERY_CHANGED then
+          local lvl, chg = parseBatteryIntent(intent)
+          processBatteryState(lvl, chg, nil)
+        end
+      end
+    })
+
+    local filter = IntentFilter()
+    filter.addAction(Intent.ACTION_BATTERY_CHANGED)
+    filter.addAction(Intent.ACTION_POWER_CONNECTED)
+    filter.addAction(Intent.ACTION_POWER_DISCONNECTED)
+    ctxRoot.registerReceiver(batteryReceiver, filter)
+    receiverRegistered = true
+  end)
+end
+
+local function unregisterBatteryReceivers()
+  if not receiverRegistered or not batteryReceiver then return end
+  pcall(function()
+    ctxRoot.unregisterReceiver(batteryReceiver)
+  end)
+  receiverRegistered = false
+  batteryReceiver = nil
+end
+
+function startBg()
+  registerBatteryReceivers()
+  local sticky = ctxRoot.registerReceiver(nil, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+  local lvl, chg = parseBatteryIntent(sticky)
+  lastCharging = chg
+  currentLevel = lvl
+  currentCharging = chg
+end
+
+function stopBg()
+  unregisterBatteryReceivers()
+end
+
+-- ========= UI STATUS UPDATER =========
+local uiHandler = Handler(Looper.getMainLooper())
+local batteryText = nil
+local uiActive = false
+
+local function refreshBatteryLabel()
+  if not batteryText then return end
+  local stateLabel = currentCharging and "Charging" or "Discharging"
+  local nightLabel = isNightQuietTime() and " | Night Quiet" or ""
+  batteryText.setText("Current Battery: " .. currentLevel .. "% (" .. stateLabel .. ")" .. nightLabel)
+end
+
+local updateRunnable
+updateRunnable = Runnable({
+  run = function()
+    if not uiActive then return end
+    refreshBatteryLabel()
+    uiHandler.postDelayed(updateRunnable, 3000)
+  end
+})
+
+local function startUiUpdates()
+  uiActive = true
+  uiHandler.removeCallbacks(updateRunnable)
+  refreshBatteryLabel()
+  uiHandler.postDelayed(updateRunnable, 3000)
+end
+
+local function stopUiUpdates()
+  uiActive = false
+  uiHandler.removeCallbacks(updateRunnable)
+end
+
+-- ========= ONE-TIME NEW YEAR GREETING (2027-01-01 ONLY) =========
+local function showOneTimeNewYearGreeting()
+  local cal = Calendar.getInstance()
+  local year = cal.get(Calendar.YEAR)
+  local month = cal.get(Calendar.MONTH) -- 0 = January
+  local day = cal.get(Calendar.DAY_OF_MONTH)
+
+  if year ~= 2027 or month ~= 0 or day ~= 1 then
+    return
+  end
+
+  local dateKey = "ny_greeting_shown_2027_01_01"
+  if prefs.getBoolean(dateKey, false) then
+    return
+  end
+
+  editor.putBoolean(dateKey, true)
+  editor.apply()
+
+  local dismissed = false
+  local autoDismissHandler = Handler(Looper.getMainLooper())
+  local greetingDlg = nil
+
+  local autoDismissRunnable = Runnable({
+    run = function()
+      if not dismissed and greetingDlg then
+        dismissed = true
+        pcall(function() greetingDlg.dismiss() end)
+      end
+    end
+  })
+
+  local function closeGreeting()
+    if dismissed then return end
+    dismissed = true
+    pcall(function() autoDismissHandler.removeCallbacks(autoDismissRunnable) end)
+    if greetingDlg then
+      pcall(function() greetingDlg.dismiss() end)
+    end
+  end
+
+  greetingDlg = LuaDialog(ctxRoot)
+  greetingDlg.setTitle("Happy New Year 2027")
+  greetingDlg.setMessage("Wishing you a productive, safe, and prosperous 2027. Thank you for using BTP Battery Assistant.")
+  greetingDlg.setCancelable(true)
+  greetingDlg.setButton("Same to You", function()
+    closeGreeting()
+  end)
+  greetingDlg.setButton2("OK", function()
+    closeGreeting()
+  end)
+  greetingDlg.setOnDismissListener{
+    onDismiss = function()
+      dismissed = true
+      pcall(function() autoDismissHandler.removeCallbacks(autoDismissRunnable) end)
+    end
+  }
+  greetingDlg.show()
+
+  autoDismissHandler.postDelayed(autoDismissRunnable, 12000)
+end
+
+-- ========= AUTO-UPDATE (NO-REPEAT + ENCRYPT HOOK) & REMOTE NOTES =========
+local function playNotification()
+  pcall(function()
+    local tone = ToneGenerator(AudioManager.STREAM_NOTIFICATION, 100)
+    tone.startTone(ToneGenerator.TONE_PROP_ACK, 100)
+    local vibrator = ctxRoot.getSystemService(Context.VIBRATOR_SERVICE)
+    if vibrator then
+      if Build.VERSION.SDK_INT >= 26 then
+        vibrator.vibrate(VibrationEffect.createOneShot(200, VibrationEffect.DEFAULT_AMPLITUDE))
+      else
+        vibrator.vibrate(200)
+      end
+    end
+  end)
+end
+
+local function showUpdateErrorDialog(title, message)
+  Handler(Looper.getMainLooper()).post(Runnable({
+    run = function()
+      local errorDialog = LuaDialog(ctxRoot)
+      errorDialog.setTitle(title)
+      errorDialog.setMessage(message)
+      errorDialog.setButton("OK", function()
+        errorDialog.dismiss()
+      end)
+      errorDialog.show()
+    end
+  }))
+end
+
+local function decodeUpdatePayload(rawCode)
+  rawCode = tostring(rawCode or "")
+  if rawCode:sub(1, #ENCRYPT_HEADER) == ENCRYPT_HEADER then
+    local body = rawCode:sub(#ENCRYPT_HEADER + 1)
+    if DECRYPT_KEY == "" then
+      return nil, "Encrypted update received without DECRYPT_KEY."
+    end
+    -- Simple XOR-hex hook; replace with your real decryptor if using AES/custom cipher
+    local out = {}
+    local klen = #DECRYPT_KEY
+    local idx = 1
+    for hexByte in body:gmatch("%x%x") do
+      local b = tonumber(hexByte, 16)
+      local k = DECRYPT_KEY:byte(((idx - 1) % klen) + 1)
+      table.insert(out, string.char(b ~ k))
+      idx = idx + 1
+    end
+    return table.concat(out), nil
+  end
+  return rawCode, nil
+end
+
+local function fetchRemoteNotes(onDone)
+  local ts = tostring(System.currentTimeMillis())
+  pcall(function()
+    Http.get(NOTES_URL .. "?t=" .. ts, function(code, response)
+      if code == 200 and response and trim(response) ~= "" then
+        remoteNotesCache = response
+      else
+        remoteNotesCache = "Notes unavailable offline."
+      end
+      if onDone then
+        Handler(Looper.getMainLooper()).post(Runnable({
+          run = function() onDone(remoteNotesCache) end
+        }))
+      end
+    end)
+  end)
+end
+
+local function performUpdate(rawMainCode, onlineVersion)
+  local mainCode, decodeErr = decodeUpdatePayload(rawMainCode)
+  if decodeErr then
+    showUpdateErrorDialog("Update Failed", decodeErr)
+    return
+  end
+  if not mainCode or trim(mainCode) == "" then
+    showUpdateErrorDialog("Update Failed", "Main plugin code is empty.")
+    return
+  end
+
+  updateInProgress = true
+
+  local function updateProcess()
+    local targetPath = PLUGIN_PATH
+    local success = false
+    local tempPath = targetPath .. ".temp_update"
+    local f = io.open(tempPath, "w")
+    if f then
+      f:write(mainCode)
+      f:close()
+
+      local fileExistsCheck = io.open(targetPath, "r")
+      if fileExistsCheck then
+        fileExistsCheck:close()
+        local delSuccess = pcall(function() os.remove(targetPath) end)
+        if delSuccess then
+          local renameSuccess = pcall(function() os.rename(tempPath, targetPath) end)
+          if renameSuccess then success = true end
+        end
+      else
+        local renameSuccess = pcall(function() os.rename(tempPath, targetPath) end)
+        if renameSuccess then success = true end
+      end
+
+      if not success then
+        pcall(function() os.remove(tempPath) end)
+      end
+    end
+
+    if success then
+      updateInProgress = false
+      autoUpdatePrefs.edit()
+        .putString("lastUpdatedVersion", normalizeVersionString(onlineVersion))
+        .putString("lastPromptedVersion", normalizeVersionString(onlineVersion))
+        .apply()
+
+      Handler(Looper.getMainLooper()).post(Runnable({
+        run = function()
+          playNotification()
+          local successDialog = LuaDialog(ctxRoot)
+          successDialog.setTitle("Update Successful")
+          successDialog.setMessage("Updated to version " .. tostring(onlineVersion) .. ".\n\nClick OK to reload.")
+          successDialog.setButton("OK", function()
+            successDialog.dismiss()
+            Handler(Looper.getMainLooper()).postDelayed(Runnable({
+              run = function()
+                local func, err = loadfile(targetPath)
+                if func then
+                  pcall(func)
+                else
+                  Toast.makeText(ctxRoot, "Error reloading plugin: " .. tostring(err), Toast.LENGTH_SHORT).show()
+                end
+              end
+            }), 1200)
+          end)
+          successDialog.show()
+        end
+      }))
+    else
+      updateInProgress = false
+      showUpdateErrorDialog("Update Failed", "Update failed. Please try again.")
+    end
+  end
+
+  Thread(Runnable{ run = updateProcess }).start()
+end
+
+local function checkUpdate()
+  if updateInProgress then return end
+  local timestamp = tostring(System.currentTimeMillis())
+  pcall(function()
+    Http.get(VERSION_URL .. "?t=" .. timestamp, function(code, response)
+      if code ~= 200 or not response then return end
+      local onlineVersion = normalizeVersionString(response)
+      if onlineVersion == "" then return end
+
+      if not isNewerVersion(onlineVersion, CURRENT_VERSION) then
+        return
+      end
+
+      -- Show dialog only once per new remote version
+      local lastPrompted = normalizeVersionString(autoUpdatePrefs.getString("lastPromptedVersion", ""))
+      if lastPrompted == onlineVersion then
+        return
+      end
+
+      Http.get(UPDATE_CODE_URL .. "?t=" .. timestamp, function(code2, mainCode)
+        if code2 ~= 200 or not mainCode or trim(mainCode) == "" then return end
+
+        autoUpdatePrefs.edit().putString("lastPromptedVersion", onlineVersion).apply()
+
+        Handler(Looper.getMainLooper()).post(Runnable({
+          run = function()
+            playNotification()
+            local updateAlertDlg = LuaDialog(ctxRoot)
+            updateAlertDlg.setTitle("Update Available!")
+            updateAlertDlg.setMessage("A new version (" .. onlineVersion .. ") is available.\nCurrent version: " .. CURRENT_VERSION .. "\n\nWould you like to update now?")
+            updateAlertDlg.setButton("Update Now", function()
+              updateAlertDlg.dismiss()
+              Toast.makeText(ctxRoot, "Downloading update...", Toast.LENGTH_SHORT).show()
+              performUpdate(mainCode, onlineVersion)
+            end)
+            updateAlertDlg.setButton2("Later", function()
+              updateAlertDlg.dismiss()
+            end)
+            updateAlertDlg.show()
+          end
+        }))
+      end)
+    end)
+  end)
+end
+
+-- ========= ABOUT DIALOG (WITH DESCRIPTION, USAGE & NOTES) =========
+function openAbout()
+  local missing = countMissingAudios()
+  local descriptionText = "BTP Battery Assistant announces battery milestones, charger connect/disconnect events, and Night Quiet Mode alerts for offline and TalkBack-friendly use."
+  local usageText = "How to use:\n1. Turn on Battery Speak Enable.\n2. Tap Listen (Sample Audio) to test voice.\n3. In Settings, choose Assistant Voice (MP3) or Device TTS, Night Quiet Mode (10 PM - 6 AM), and Repeat Count."
+
+  local aboutLayout = {
+    ScrollView,
+    {
+      LinearLayout,
+      orientation = "vertical",
+      padding = "16dp",
+
+      {
+        TextView,
+        text = "BTP Battery Assistant",
+        textSize = "20sp"
+      },
+      {
+        TextView,
+        text = "Version: " .. CURRENT_VERSION
+      },
+      {
+        TextView,
+        text = "Developed by Blind Tech Power Hub"
+      },
+      {
+        TextView,
+        text = "Developer: Ibrahim Ansari"
+      },
+      {
+        TextView,
+        text = "\n" .. descriptionText
+      },
+      {
+        TextView,
+        text = "\n" .. usageText
+      },
+      {
+        TextView,
+        text = "\nAudio Slots Loaded: 12 (Missing files: " .. missing .. ")"
+      },
+      {
+        TextView,
+        id = "notesView",
+        text = "\nNotes:\n" .. remoteNotesCache
+      },
+      {
+        Button,
+        text = "Refresh Notes",
+        onClick = function()
+          if notesView then notesView.setText("\nNotes:\nLoading notes...") end
+          fetchRemoteNotes(function(txt)
+            if notesView then notesView.setText("\nNotes:\n" .. txt) end
+          end)
+        end
+      },
+      {
+        Button,
+        text = "Contact Developer (WhatsApp)",
+        onClick = function()
+          local i = Intent(Intent.ACTION_VIEW)
+          i.setData(Uri.parse("https://wa.me/917481878723"))
+          ctxRoot.startActivity(i)
+        end
+      },
+      {
+        Button,
+        text = "Back",
+        onClick = function()
+          aboutDlg.dismiss()
+        end
+      }
+    }
+  }
+
+  aboutDlg = LuaDialog(ctxRoot)
+  aboutDlg.setTitle("About")
+  aboutDlg.setView(loadlayout(aboutLayout))
+  aboutDlg.show()
+
+  fetchRemoteNotes(function(txt)
+    if notesView then notesView.setText("\nNotes:\n" .. txt) end
+  end)
+end
+
+-- ========= SETTINGS DIALOG (NO ABOUT HERE, HAS VOICE & TTS) =========
+function openSettings()
+  local layout = {
+    LinearLayout,
+    orientation = "vertical",
+    padding = "16dp",
+
+    {
+      CheckBox,
+      id = "chkBg",
+      text = "Run in Background"
+    },
+    {
+      CheckBox,
+      id = "chkNight",
+      text = "Night Quiet Mode (10 PM - 6 AM: 10% & Charger only)"
+    },
+    {
+      TextView,
+      text = "Voice Source"
+    },
+    {
+      Spinner,
+      id = "voiceSpinner"
+    },
+    {
+      Button,
+      text = "Open Device TTS Settings",
+      onClick = function()
+        openDeviceTtsSettings()
+      end
+    },
+    {
+      TextView,
+      text = "Repeat Count"
+    },
+    {
+      Spinner,
+      id = "repeatSpinner"
+    },
+    {
+      Button,
+      text = "Back",
+      onClick = function()
+        dlg.dismiss()
+      end
+    }
+  }
+
+  dlg = LuaDialog(ctxRoot)
+  dlg.setTitle("Settings")
+  dlg.setView(loadlayout(layout))
+  dlg.show()
+
+  local repeatItems = {"1", "2", "3", "4", "5"}
+  local repeatAdapter = ArrayAdapter(ctxRoot, android.R.layout.simple_list_item_1, repeatItems)
+  repeatSpinner.setAdapter(repeatAdapter)
+  repeatSpinner.setSelection(getRepeat() - 1)
+
+  local voiceItems = {"Assistant Voice (Original Audio)", "Device TTS"}
+  local voiceAdapter = ArrayAdapter(ctxRoot, android.R.layout.simple_list_item_1, voiceItems)
+  voiceSpinner.setAdapter(voiceAdapter)
+  voiceSpinner.setSelection(getVoiceMode() == "tts" and 1 or 0)
+
+  chkBg.setChecked(getBgEnabled())
+  chkNight.setChecked(getNightModeEnabled())
+
+  chkBg.setOnCheckedChangeListener{
+    onCheckedChanged = function(v, c)
+      setBgEnabled(c)
+      if c then startBg() else stopBg() end
+    end
+  }
+
+  chkNight.setOnCheckedChangeListener{
+    onCheckedChanged = function(v, c)
+      setNightModeEnabled(c)
+      refreshBatteryLabel()
+    end
+  }
+
+  voiceSpinner.setOnItemSelectedListener{
+    onItemSelected = function(p, v, pos, id)
+      if pos == 1 then
+        setVoiceMode("tts")
+        initTts()
+      else
+        setVoiceMode("audio")
+      end
+    end
+  }
+
+  repeatSpinner.setOnItemSelectedListener{
+    onItemSelected = function(p, v, pos, id)
+      setRepeat(pos + 1)
+    end
+  }
+end
+
+-- ========= MAIN UI (ACCESSIBILITY-FIRST ORDER) =========
+local layout = {
+  LinearLayout,
+  orientation = "vertical",
+  padding = "16dp",
+
+  {
+    TextView,
+    id = "batteryText",
+    text = "Current Battery: --%",
+    textSize = "18sp"
+  },
+  {
+    CheckBox,
+    id = "chkSpeak",
+    text = "Battery Speak Enable"
+  },
+  {
+    Button,
+    text = "Listen (Sample Audio)",
+    onClick = function()
+      playAudio(audio.sample, 1, true, "Sample battery assistant voice")
+    end
+  },
+  {
+    Button,
+    text = "Settings",
+    onClick = function()
+      openSettings()
+    end
+  },
+  {
+    Button,
+    text = "About",
+    onClick = function()
+      openAbout()
+    end
+  },
+  {
+    Button,
+    text = "Apply & Exit",
+    onClick = function()
+      stopUiUpdates()
+      dialog.dismiss()
+    end
+  },
+  {
+    TextView,
+    text = "BTP Battery Assistant • Blind Tech Power Hub"
+  }
+}
+
+dialog = LuaDialog(ctxRoot)
+_G.mainDialog = dialog
+dialog.setTitle("BTP Battery Assistant")
+dialog.setView(loadlayout(layout))
+dialog.setOnDismissListener{
+  onDismiss = function()
+    stopUiUpdates()
+  end
+}
+dialog.show()
+
+showOneTimeNewYearGreeting()
+
+chkSpeak.setChecked(getSpeakEnabled())
+chkSpeak.setOnCheckedChangeListener{
+  onCheckedChanged = function(v, c)
+    setSpeakEnabled(c)
+    if c then
+      local sticky = ctxRoot.registerReceiver(nil, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+      local lvl, chg = parseBatteryIntent(sticky)
+      lastCharging = chg
+      currentLevel = lvl
+      currentCharging = chg
+      refreshBatteryLabel()
+    end
+  end
+}
+
+if getBgEnabled() then
+  startBg()
+else
+  local sticky = ctxRoot.registerReceiver(nil, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+  local lvl, chg = parseBatteryIntent(sticky)
+  lastCharging = chg
+  currentLevel = lvl
+  currentCharging = chg
+end
+
+startUiUpdates()
+fetchRemoteNotes()
+
+Handler(Looper.getMainLooper()).postDelayed(Runnable({
+  run = function()
+    checkUpdate()
+  end
+}), 3000)
